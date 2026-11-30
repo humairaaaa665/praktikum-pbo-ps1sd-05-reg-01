@@ -1,0 +1,195 @@
+/* ===== Dasar halaman ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #eef2f7;
+    color: #2d3748;
+    margin: 0;
+    padding: 30px 15px;
+    line-height: 1.6;
+}
+
+/* Kartu putih di tengah */
+.container {
+    max-width: 780px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 30px 35px;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== 1. Judul ===== */
+h1 {
+    text-align: center;
+    color: #2c4a7c;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+h2 {
+    text-align: center;
+    font-weight: normal;
+    color: #5a6b85;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+h3 {
+    color: #2c4a7c;
+    margin-bottom: 8px;
+}
+
+/* ===== 2. Tabel ===== */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+th, td {
+    border: 1px solid #d5dce6;
+    padding: 12px 15px;
+    text-align: center;
+}
+
+th {
+    background-color: #4a6fa5;
+    color: #ffffff;
+}
+
+/* Baris selang-seling biar gampang dibaca */
+tbody tr:nth-child(even) {
+    background-color: #f6f8fb;
+}
+
+/* ===== 3. Baris model terbaik (selector ID, satu elemen saja) ===== */
+#baris-terbaik {
+    background-color: #d4f5d4;
+    font-weight: bold;
+}
+
+/* ===== 4. Kata "terbaik" (span inline, kalimat tidak terpecah) ===== */
+.tanda-terbaik {
+    background-color: yellow;
+    font-style: italic;
+}
+
+/* ===== Daftar, info, dan link ===== */
+ul {
+    padding-left: 22px;
+}
+
+.info {
+    background-color: #eaf1fb;
+    border-left: 4px solid #4a6fa5;
+    padding: 10px 16px;
+    margin: 20px 0;
+    border-radius: 4px;
+}
+
+.info p {
+    margin: 4px 0;
+}
+
+a {
+    color: #2c6fbb;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #1b4b85;
+}
+
+/* ===== 5. Form (kotak abu-abu muda) ===== */
+form {
+    background-color: #f0f0f0;
+    padding: 22px 25px;
+    margin: 25px 0 5px 0;
+    border-radius: 8px;
+    border: 1px solid #dcdcdc;
+}
+
+form h3 {
+    margin-top: 0;
+}
+
+.baris-form {
+    margin-bottom: 16px;
+}
+
+label,
+.judul-pilihan {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+select {
+    width: 100%;
+    padding: 9px 12px;
+    border: 1px solid #b8c2d0;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: #ffffff;
+}
+
+input[type="text"]:focus,
+select:focus {
+    outline: none;
+    border-color: #4a6fa5;
+    box-shadow: 0 0 0 3px rgba(74, 111, 165, 0.2);
+}
+
+/* Pilihan radio berjajar */
+.pilihan {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.pilihan input[type="radio"] {
+    margin-right: 5px;
+}
+
+.pilihan label {
+    display: inline;
+    font-weight: normal;
+    margin-bottom: 0;
+}
+
+/* ===== Tombol ===== */
+.tombol {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 9px 22px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn-reset {
+    background-color: #cbd2dc;
+    color: #2d3748;
+}
+
+.btn-reset:hover {
+    background-color: #b6bfcc;
+}
+
+.btn-kirim {
+    background-color: #4a6fa5;
+    color: #ffffff;
+}
+
+.btn-kirim:hover {
+    background-color: #2c4a7c;
+}
